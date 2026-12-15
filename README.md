@@ -1,26 +1,38 @@
-# Hi, I'm Khandokar Mortaja Nijul
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1426,50:1E3A6E,100:3B82F6&height=200&section=header&text=Khandokar%20Mortaja%20Nijul&fontSize=40&fontColor=F8FAFC&fontAlignY=40&animation=fadeIn" width="100%" />
+</p>
 
-Computer Science and Engineering, Daffodil International University, Dhaka. I like building interfaces people can play with, from a 3D planet simulator to small Java tools.
+<p align="center">
+  <strong>Computer Science & Engineering · Web Development · 3D Interfaces · NLP</strong><br>
+  Final-year CSE student at Daffodil International University, Dhaka
+</p>
 
-- Final-year project: Bangla sentiment analysis with transformer models (team project, DIU, 2026)
-- Latest build: Exoplanet Builder, a 3D science-museum kiosk where visitors design a planet and see how habitable it is
+<p align="center">
+  <a href="https://nijul.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1E3A6E?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/mortaja-nijul-9a5a9b1ba"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:mortajanijul47@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-## Featured project
+### About
 
-### [Exoplanet Builder](https://github.com/mortaja-nijul/Exoplanet-Builder)
+- Builds interactive web apps and 3D interfaces with React, TypeScript and Three.js.
+- Final-year project: Bangla sentiment analysis with transformer models (team project, DIU, 2026).
+- Executive Member of the DIU Computer & Programming Club.
+- Open to internships and entry-level roles in software, data and IT.
 
-A 3D exoplanet simulator made for a science-museum kiosk, built for CSE 441 (UI & UX Design). Visitors change star type, distance, pressure and the gas mix, and a habitability score updates as they go. It has guided missions, a discovery gallery with planet certificates, an AI astrobiology probe on Google Gemini, and accessibility modes for high contrast, large text, read-aloud and reduced motion.
+### Featured work
 
-`React` `TypeScript` `Three.js` `React Three Fiber` `Zustand` `Tailwind CSS` `Express`
-
-[Source code](https://github.com/mortaja-nijul/Exoplanet-Builder)
-
-## Other work
-
-| Project | What it does | Built with |
+| Project | What it is | Links |
 |---|---|---|
-| [RMG Management System](https://github.com/mortaja-nijul/mini-project) | Console app for a garment business: inventory, customers, and orders with discounts and input checks | Java, Maven |
+| **Exoplanet Builder** | 3D science-museum kiosk: design a planet, see a live habitability score and a Gemini AI astrobiology report (React, TypeScript, Three.js, Express) | [Live](https://exoplanet-builder-603695200346.asia-southeast1.run.app) · [Code](https://github.com/mortaja-nijul/Exoplanet-Builder) |
+| **Personal Portfolio** | Five-page portfolio site in plain HTML, CSS and JavaScript, with dark mode and a contact form | [Live](https://nijul.vercel.app) · [Code](https://github.com/mortaja-nijul/Nijul_Portfolio) |
+| **RMG Management System** | Java console app for a garment business: inventory, customers and orders with discounts | [Code](https://github.com/mortaja-nijul/mini-project) |
+| **The Jungle Book 2D** | Animated jungle scene in C++ and OpenGL, built on DDA, Bresenham and midpoint circle algorithms | [Code](https://github.com/mortaja-nijul/2D_project) |
 
-## Tools I've built with
+### Tools and technologies
 
-Java · TypeScript · React · Three.js · Vite · Tailwind CSS · Node.js and Express · Git
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,java,js,ts,html,css,react,nodejs,express,threejs,tailwind,vite,maven,git,github,gcp&perline=8" />
+</p>
+
+<p align="center"><em>Learning by building, one project at a time.</em></p>
