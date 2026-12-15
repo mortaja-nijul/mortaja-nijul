@@ -26,8 +26,8 @@
 |---|---|---|
 | **Exoplanet Builder** | 3D science-museum kiosk: design a planet, see a live habitability score and a Gemini AI astrobiology report (React, TypeScript, Three.js, Express) | [Live](https://exoplanet-builder-603695200346.asia-southeast1.run.app) · [Code](https://github.com/mortaja-nijul/Exoplanet-Builder) |
 | **Personal Portfolio** | Five-page portfolio site in plain HTML, CSS and JavaScript, with dark mode and a contact form | [Live](https://nijul.vercel.app) · [Code](https://github.com/mortaja-nijul/Nijul_Portfolio) |
-| **RMG Management System** | Java console app for a garment business: inventory, customers and orders with discounts | [Code](https://github.com/mortaja-nijul/mini-project) |
-| **The Jungle Book 2D** | Animated jungle scene in C++ and OpenGL, built on DDA, Bresenham and midpoint circle algorithms | [Code](https://github.com/mortaja-nijul/2D_project) |
+| **RMG Management System** | Java console app for a garment business: inventory, customers and orders with discounts | [Code](https://github.com/mortaja-nijul/rmg-management-system) |
+| **The Jungle Book 2D** | Animated jungle scene in C++ and OpenGL, built on DDA, Bresenham and midpoint circle algorithms | [Code](https://github.com/mortaja-nijul/jungle-book-2d-opengl) |
 
 ### Tools and technologies
 
