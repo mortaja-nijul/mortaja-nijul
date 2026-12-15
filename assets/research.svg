@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1022"/><stop offset="1" stop-color="#1a1236"/>
+    </linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#64748b"/>
+    </marker>
+    <style>
+      .s{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+      .m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+      .flow{stroke-dasharray:6 8;animation:mv 1.2s linear infinite}
+      @keyframes mv{to{stroke-dashoffset:-14}}
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="url(#bg)" stroke="#1e293b"/>
+  <text class="m" x="36" y="42" font-size="12" letter-spacing="1.5" fill="#fbbf24">FINAL-YEAR RESEARCH · HOW THE EXPERIMENT WORKS</text>
+
+  <!-- 1 corpus -->
+  <g class="s">
+    <rect x="36" y="80" width="250" height="180" rx="12" fill="#fbbf24" fill-opacity="0.07" stroke="#fbbf24" stroke-opacity="0.4"/>
+    <text class="m" x="56" y="106" font-size="11" fill="#fbbf24">01 · DATA</text>
+    <text x="56" y="134" font-size="18" font-weight="700" fill="#f1f5f9">Bangla comment corpus</text>
+    <text x="56" y="160" font-size="13.5" fill="#94a3b8">Built by our team. Every comment</text>
+    <text x="56" y="180" font-size="13.5" fill="#94a3b8">is labelled for sentiment and</text>
+    <text x="56" y="200" font-size="13.5" fill="#94a3b8">tagged with its domain and source.</text>
+    <g class="m" font-size="11.5">
+      <rect x="56"  y="220" width="70" height="24" rx="6" fill="#86efac" fill-opacity="0.16"/><text x="91"  y="236" text-anchor="middle" fill="#86efac">positive</text>
+      <rect x="134" y="220" width="64" height="24" rx="6" fill="#7dd3fc" fill-opacity="0.16"/><text x="166" y="236" text-anchor="middle" fill="#7dd3fc">neutral</text>
+      <rect x="206" y="220" width="70" height="24" rx="6" fill="#f0abfc" fill-opacity="0.16"/><text x="241" y="236" text-anchor="middle" fill="#f0abfc">negative</text>
+    </g>
+  </g>
+
+  <path class="flow" d="M292 170 H 352" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+  <text class="m" x="322" y="160" text-anchor="middle" font-size="11" fill="#64748b">fine-tune</text>
+
+  <!-- 2 models -->
+  <g class="s">
+    <rect x="362" y="62" width="300" height="214" rx="12" fill="#ffffff" fill-opacity="0.03" stroke="#334155"/>
+    <text class="m" x="382" y="88" font-size="11" fill="#7dd3fc">02 · FOUR TRANSFORMERS</text>
+    <g font-size="15" font-weight="600">
+      <rect x="382" y="102" width="260" height="36" rx="8" fill="#070b1a" stroke="#fbbf24" stroke-opacity="0.55"/>
+      <text x="398" y="125" fill="#e2e8f0">BanglaBERT</text><text x="628" y="125" text-anchor="end" class="m" font-size="11" font-weight="400" fill="#64748b">Bangla only</text>
+      <rect x="382" y="144" width="260" height="36" rx="8" fill="#070b1a" stroke="#7dd3fc" stroke-opacity="0.55"/>
+      <text x="398" y="167" fill="#e2e8f0">mBERT</text><text x="628" y="167" text-anchor="end" class="m" font-size="11" font-weight="400" fill="#64748b">multilingual</text>
+      <rect x="382" y="186" width="260" height="36" rx="8" fill="#070b1a" stroke="#7dd3fc" stroke-opacity="0.55"/>
+      <text x="398" y="209" fill="#e2e8f0">XLM-R base</text><text x="628" y="209" text-anchor="end" class="m" font-size="11" font-weight="400" fill="#64748b">multilingual</text>
+      <rect x="382" y="228" width="260" height="36" rx="8" fill="#070b1a" stroke="#c4b5fd" stroke-opacity="0.55"/>
+      <text x="398" y="251" fill="#e2e8f0">DistilBERT</text><text x="628" y="251" text-anchor="end" class="m" font-size="11" font-weight="400" fill="#64748b">multilingual · small</text>
+    </g>
+  </g>
+
+  <path class="flow" d="M668 130 C 712 130, 712 112, 752 112" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+  <path class="flow" d="M668 214 C 712 214, 712 230, 752 230" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+
+  <!-- 3 tests -->
+  <g class="s">
+    <text class="m" x="762" y="66" font-size="11" fill="#86efac">03 · TEST</text>
+    <rect x="762" y="78" width="210" height="70" rx="12" fill="#86efac" fill-opacity="0.07" stroke="#86efac" stroke-opacity="0.4"/>
+    <text x="867" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#f1f5f9">In-domain</text>
+    <text x="867" y="130" text-anchor="middle" font-size="12.5" fill="#94a3b8">same domain as training</text>
+    <rect x="762" y="196" width="210" height="70" rx="12" fill="#f0abfc" fill-opacity="0.07" stroke="#f0abfc" stroke-opacity="0.4"/>
+    <text x="867" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#f1f5f9">Cross-domain</text>
+    <text x="867" y="248" text-anchor="middle" font-size="12.5" fill="#94a3b8">domains never seen in training</text>
+  </g>
+
+  <path class="flow" d="M978 113 C 1004 113, 1004 170, 1022 170" stroke="#64748b" stroke-width="2" fill="none"/>
+  <path class="flow" d="M978 231 C 1004 231, 1004 170, 1022 170" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+
+  <!-- 4 compare -->
+  <g class="s">
+    <rect x="1030" y="78" width="136" height="188" rx="12" fill="#ffffff" fill-opacity="0.03" stroke="#334155"/>
+    <text class="m" x="1098" y="102" text-anchor="middle" font-size="11" fill="#c4b5fd">04 · COMPARE</text>
+    <text x="1098" y="134" text-anchor="middle" font-size="14" font-weight="700" fill="#f1f5f9">Accuracy</text>
+    <text x="1098" y="156" text-anchor="middle" font-size="12" fill="#94a3b8">against</text>
+    <text x="1098" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#f1f5f9">speed and size</text>
+    <text class="m" x="1098" y="240" text-anchor="middle" font-size="10" fill="#64748b">paper in preparation</text>
+  </g>
+</svg>
