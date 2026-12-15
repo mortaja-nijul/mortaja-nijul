@@ -47,10 +47,3 @@ I'm open to internships and entry-level roles in software development, web devel
 </p>
 
 Next I want to go deeper into machine learning: training transformer models, then building apps on top of large language models.
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mortaja-nijul/mortaja-nijul/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/mortaja-nijul/mortaja-nijul/output/snake.svg" alt="Contribution graph being eaten by a snake" width="100%">
-  </picture>
-</p>
