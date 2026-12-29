@@ -1,57 +1,76 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Khandokar Mortaja Nijul: final-year CSE student at Daffodil International University building web apps, 3D interfaces and Bangla NLP" width="100%">
-</p>
-
-<p align="center">
-  <a href="https://nijul.vercel.app"><img src="https://img.shields.io/badge/Portfolio-nijul.vercel.app-0d1530?style=for-the-badge&logo=vercel&logoColor=fbbf24&labelColor=070b1a" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/mortaja-nijul-9a5a9b1ba"><img src="https://img.shields.io/badge/LinkedIn-Mortaja%20Nijul-0d1530?style=for-the-badge&logo=linkedin&logoColor=7dd3fc&labelColor=070b1a" alt="LinkedIn"></a>
-  <a href="mailto:mortajanijul47@gmail.com"><img src="https://img.shields.io/badge/Email-mortajanijul47%40gmail.com-0d1530?style=for-the-badge&logo=gmail&logoColor=f0abfc&labelColor=070b1a" alt="Email"></a>
-  <img src="https://komarev.com/ghpvc/?username=mortaja-nijul&style=for-the-badge&color=0d1530&label=PROFILE+VIEWS" alt="Profile views">
-</p>
-
-I'm a final-year Computer Science and Engineering student at Daffodil International University in Dhaka. I like building things people can see and play with: my latest project, Bank of North Bengal, is a full bank management system where a customer, a teller and a manager each see only their own work. Exoplanet Builder is a 3D science-museum kiosk where visitors design a planet and an AI explains whether life could survive there. For my final-year research I'm studying how well transformer models understand Bangla text from domains they never saw in training.
-
-I'm open to internships and entry-level roles in software development, web development and data.
-
-## Research
-
-<p align="center">
-  <img src="assets/research.svg" alt="Diagram: a Bangla comment corpus tagged by domain is used to fine-tune four transformers (BanglaBERT, mBERT, XLM-R, DistilBERT), which are tested in-domain and cross-domain and compared on accuracy against speed and size" width="100%">
-</p>
-
-**Bangla sentiment across domains** — my final-year design project with [Roshaed Al Fardin](https://github.com/RalF-in), supervised by Raja Tariqul Hasan Tusher. We built the corpus ourselves and recorded the domain and source of every comment, so a model can be trained on one domain and tested on another. A paper is in preparation. [Project repository →](https://github.com/RalF-in/bangla-sentiment-crossdomain)
-
-## Featured projects
-
-<p align="center">
-  <a href="https://github.com/mortaja-nijul/bank-management-system"><img src="assets/cards/bank.svg" width="99%" alt="Bank of North Bengal: a bank management system with nine roles, in React, Node.js and PostgreSQL"></a>
-  <a href="https://github.com/mortaja-nijul/Exoplanet-Builder"><img src="assets/cards/exoplanet.svg" width="49%" alt="Exoplanet Builder: 3D planet simulator with AI astrobiology reports"></a>
-  <a href="https://github.com/mortaja-nijul/Nijul_Portfolio"><img src="assets/cards/portfolio.svg" width="49%" alt="Personal portfolio website"></a>
-  <a href="https://github.com/mortaja-nijul/rmg-management-system"><img src="assets/cards/rmg.svg" width="49%" alt="RMG Management System in Java"></a>
-  <a href="https://github.com/mortaja-nijul/jungle-book-2d-opengl"><img src="assets/cards/jungle.svg" width="49%" alt="The Jungle Book 2D animation in C++ and OpenGL"></a>
-</p>
-
-<p align="center">
-  <a href="https://bank-of-north-bengal.vercel.app"><b>Try the bank live</b></a> · <a href="https://exoplanet-builder-603695200346.asia-southeast1.run.app"><b>Try Exoplanet Builder live</b></a> · <a href="https://nijul.vercel.app"><b>Visit my portfolio</b></a>
-</p>
-
-## Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,js,ts,html,css,react,nodejs,express,postgres,threejs,tailwind,vite,maven,git,github,gcp,vercel,cloudflare,vscode&theme=dark" alt="C++, Java, JavaScript, TypeScript, HTML, CSS, React, Node.js, Express, PostgreSQL, Three.js, Tailwind CSS, Vite, Maven, Git, GitHub, Google Cloud, Vercel, Cloudflare, VS Code">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SSC%20%26%20HSC-GPA%205.00-0d1530?style=flat-square&labelColor=070b1a&color=fbbf24" alt="SSC and HSC GPA 5.00">
-  <img src="https://img.shields.io/badge/DIU%20Computer%20%26%20Programming%20Club-Executive%20Member-0d1530?style=flat-square&labelColor=070b1a&color=7dd3fc" alt="Executive Member, DIU Computer and Programming Club">
-  <img src="https://img.shields.io/badge/Exoplanet%20Builder-live%20on%20Google%20Cloud-0d1530?style=flat-square&logo=googlecloud&logoColor=c4b5fd&labelColor=070b1a&color=c4b5fd" alt="Exoplanet Builder live on Google Cloud">
-</p>
-
-Next I want to go deeper into machine learning: training transformer models, then building apps on top of large language models.
-
-<p align="center">
+<a href="https://nijul.vercel.app">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mortaja-nijul/mortaja-nijul/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/mortaja-nijul/mortaja-nijul/output/snake.svg" alt="Contribution graph being eaten by a snake" width="100%">
+    <source media="(max-width: 600px)" srcset="assets/cloth-small.svg">
+    <img src="assets/cloth.svg" width="100%" alt="Mortaja Nijul, stitched on indigo cloth, above a paddy field with a bear, a ringed planet and shirts on a line">
   </picture>
+</a>
+
+<p align="center">
+  <a href="https://nijul.vercel.app"><img src="assets/label-portfolio.svg" height="50" alt="Portfolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/mortaja-nijul-9a5a9b1ba"><img src="assets/label-linkedin.svg" height="50" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:mortajanijul47@gmail.com"><img src="assets/label-email.svg" height="50" alt="Email me"></a>
+</p>
+
+This page is a *nakshi kantha*, the stitched cloth of Bengal that tells a story. Every picture in mine is something I made: the paddy field is a bank, the planet is a museum exhibit, the bear walks through a jungle I drew in code, and the shirts are a garments business.
+
+I'm in my last semester at Daffodil International University and an executive member of its Computer and Programming Club.
+
+> [!TIP]
+> I'm looking for an internship or a first job in software or web development. [Write to me](mailto:mortajanijul47@gmail.com).
+
+## What I have made
+
+<a href="https://bank-of-north-bengal.vercel.app">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/bank-small.svg">
+    <img src="assets/bank.svg" width="100%" alt="Bank of North Bengal: a complete bank with nine roles, made with React, Node.js and PostgreSQL">
+  </picture>
+</a>
+<a href="https://exoplanet-builder-603695200346.asia-southeast1.run.app">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/exoplanet-small.svg">
+    <img src="assets/exoplanet.svg" width="100%" alt="Exoplanet Builder: design a planet in 3D and see whether life could survive there">
+  </picture>
+</a>
+<p align="center">
+  <a href="https://github.com/mortaja-nijul/jungle-book-2d-opengl"><img src="assets/jungle.svg" width="410" alt="The Jungle Book in 2D: a moving jungle in C++ and OpenGL"></a>
+  <a href="https://github.com/mortaja-nijul/rmg-management-system"><img src="assets/garments.svg" width="410" alt="RMG Management System: garment stock and orders in Java"></a>
+</p>
+
+| Project | See it | Read it |
+|---|---|---|
+| Bank of North Bengal | [Try the bank](https://bank-of-north-bengal.vercel.app) | [Code](https://github.com/mortaja-nijul/bank-management-system) and [how it works](https://github.com/mortaja-nijul/bank-management-system/blob/main/docs/HOW_IT_WORKS.md) |
+| Exoplanet Builder | [Build a planet](https://exoplanet-builder-603695200346.asia-southeast1.run.app) | [Code](https://github.com/mortaja-nijul/Exoplanet-Builder) |
+| The Jungle Book in 2D | [Pictures](https://github.com/mortaja-nijul/jungle-book-2d-opengl#readme) | [Code](https://github.com/mortaja-nijul/jungle-book-2d-opengl/blob/main/main.cpp) |
+| RMG Management System | [Pictures](https://github.com/mortaja-nijul/rmg-management-system#readme) | [Code](https://github.com/mortaja-nijul/rmg-management-system/blob/main/src/main/java/me/nijul/rmg/Rmg.java) |
+
+## What I am finding out
+
+A computer that learned Bangla from one place, such as film reviews, often gets confused somewhere else, such as news comments. For my final-year research I measure how confused, with [Roshaed Al Fardin](https://github.com/RalF-in) and our supervisor Raja Tariqul Hasan Tusher. We are writing the paper now.
+
+<a href="https://github.com/RalF-in/bangla-sentiment-crossdomain">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/research-small.svg">
+    <img src="assets/research.svg" width="100%" alt="Bangla comments train four language models. Each one is tested on the same domain and on a new domain.">
+  </picture>
+</a>
+
+## My threads
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/tools-small.svg">
+  <img src="assets/tools.svg" width="100%" alt="Pages: TypeScript, JavaScript, React, Tailwind, HTML, CSS and Vite. Servers and data: Node.js, Express, PostgreSQL, Java and Maven. 3D and graphics: Three.js, C++ and OpenGL. Every day: Git, GitHub, Vercel, Cloudflare and Google Cloud.">
+</picture>
+
+Next I want to learn machine learning properly: how to train language models, and how to build useful things with them.
+
+## Still stitching
+
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/mortaja-nijul/mortaja-nijul/output/year-small.svg">
+  <img src="https://raw.githubusercontent.com/mortaja-nijul/mortaja-nijul/output/year.svg" width="100%" alt="My last year on GitHub as cross-stitch. One stitch is one day.">
+</picture>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mortaja-nijul&style=for-the-badge&color=1b2452&labelColor=e2483d&label=Visitors" alt="Visitors">
 </p>
