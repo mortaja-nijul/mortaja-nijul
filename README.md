@@ -9,7 +9,7 @@
   <img src="https://komarev.com/ghpvc/?username=mortaja-nijul&style=for-the-badge&color=0d1530&label=PROFILE+VIEWS" alt="Profile views">
 </p>
 
-I'm a final-year Computer Science and Engineering student at Daffodil International University in Dhaka. I like building things people can see and play with: my latest project, Exoplanet Builder, is a 3D science-museum kiosk where visitors design a planet and an AI explains whether life could survive there. For my final-year research I'm studying how well transformer models understand Bangla text from domains they never saw in training.
+I'm a final-year Computer Science and Engineering student at Daffodil International University in Dhaka. I like building things people can see and play with: my latest project, Bank of North Bengal, is a full bank management system where a customer, a teller and a manager each see only their own work. Exoplanet Builder is a 3D science-museum kiosk where visitors design a planet and an AI explains whether life could survive there. For my final-year research I'm studying how well transformer models understand Bangla text from domains they never saw in training.
 
 I'm open to internships and entry-level roles in software development, web development and data.
 
@@ -24,6 +24,7 @@ I'm open to internships and entry-level roles in software development, web devel
 ## Featured projects
 
 <p align="center">
+  <a href="https://github.com/mortaja-nijul/bank-management-system"><img src="assets/cards/bank.svg" width="99%" alt="Bank of North Bengal: a bank management system with nine roles, in React, Node.js and PostgreSQL"></a>
   <a href="https://github.com/mortaja-nijul/Exoplanet-Builder"><img src="assets/cards/exoplanet.svg" width="49%" alt="Exoplanet Builder: 3D planet simulator with AI astrobiology reports"></a>
   <a href="https://github.com/mortaja-nijul/Nijul_Portfolio"><img src="assets/cards/portfolio.svg" width="49%" alt="Personal portfolio website"></a>
   <a href="https://github.com/mortaja-nijul/rmg-management-system"><img src="assets/cards/rmg.svg" width="49%" alt="RMG Management System in Java"></a>
@@ -31,13 +32,13 @@ I'm open to internships and entry-level roles in software development, web devel
 </p>
 
 <p align="center">
-  <a href="https://exoplanet-builder-603695200346.asia-southeast1.run.app"><b>Try Exoplanet Builder live</b></a> · <a href="https://nijul.vercel.app"><b>Visit my portfolio</b></a>
+  <a href="https://bank-of-north-bengal.vercel.app"><b>Try the bank live</b></a> · <a href="https://exoplanet-builder-603695200346.asia-southeast1.run.app"><b>Try Exoplanet Builder live</b></a> · <a href="https://nijul.vercel.app"><b>Visit my portfolio</b></a>
 </p>
 
 ## Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,js,ts,html,css,react,nodejs,express,threejs,tailwind,vite,maven,git,github,gcp,vscode&theme=dark" alt="C++, Java, JavaScript, TypeScript, HTML, CSS, React, Node.js, Express, Three.js, Tailwind CSS, Vite, Maven, Git, GitHub, Google Cloud, VS Code">
+  <img src="https://skillicons.dev/icons?i=cpp,java,js,ts,html,css,react,nodejs,express,postgres,threejs,tailwind,vite,maven,git,github,gcp,vercel,cloudflare,vscode&theme=dark" alt="C++, Java, JavaScript, TypeScript, HTML, CSS, React, Node.js, Express, PostgreSQL, Three.js, Tailwind CSS, Vite, Maven, Git, GitHub, Google Cloud, Vercel, Cloudflare, VS Code">
 </p>
 
 <p align="center">
