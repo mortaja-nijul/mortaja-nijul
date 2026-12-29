@@ -11,7 +11,7 @@
   <a href="mailto:mortajanijul47@gmail.com"><img src="assets/label-email.svg" height="50" alt="Email me"></a>
 </p>
 
-This page is a *nakshi kantha*, the stitched cloth of Bengal that tells a story. Mine tells what I have made: the paddy is a bank, the planet and the bear are what they look like, and the shirts belong to a garments business.
+This page is a *nakshi kantha*, the stitched cloth of Bengal that tells a story. Every picture in mine is something I made: the paddy field is a bank, the planet is a museum exhibit, the bear walks through a jungle I drew in code, and the shirts are a garments business.
 
 I'm in my last semester at Daffodil International University and an executive member of its Computer and Programming Club.
 
