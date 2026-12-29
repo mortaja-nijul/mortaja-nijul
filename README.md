@@ -1,7 +1,7 @@
 <a href="https://nijul.vercel.app">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/cloth-small.svg">
-    <img src="assets/cloth.svg" width="100%" alt="Mortaja Nijul, stitched on indigo cloth, above a paddy field with a bear, a ringed planet and shirts on a line">
+    <img src="assets/cloth.svg" width="100%" alt="Mortaja Nijul, Frontend Developer, stitched on indigo cloth above a paddy field with a bear, a ringed planet and shirts on a line">
   </picture>
 </a>
 
