@@ -1,0 +1,30 @@
+name: Stitch the calendar
+
+on:
+  schedule:
+    - cron: "10 18 * * *" # just after midnight in Dhaka
+  workflow_dispatch:
+  push:
+    paths: ["stitch/**", ".github/workflows/calendar.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  stitch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Draw the last year
+        run: python3 stitch/calendar.py "$GITHUB_REPOSITORY_OWNER" /tmp/pictures
+        env: { GITHUB_TOKEN: "${{ github.token }}" }
+      - name: Save the pictures on the output branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch output
+          cp /tmp/pictures/*.svg .
+          git add ./*.svg
+          git diff --cached --quiet || (git commit -m "Stitch the calendar" && git push origin output)
