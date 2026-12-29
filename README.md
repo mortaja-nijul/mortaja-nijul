@@ -13,10 +13,10 @@
 
 This page is a *nakshi kantha*, the stitched cloth of Bengal that tells a story. Every picture in mine is something I made: the paddy field is a bank, the planet is a museum exhibit, the bear walks through a jungle I drew in code, and the shirts are a garments business.
 
-I'm in my last semester at Daffodil International University and an executive member of its Computer and Programming Club.
+I have just completed my B.Sc. in Computer Science and Engineering at Daffodil International University, where I was an executive member of the Computer and Programming Club.
 
 > [!TIP]
-> I'm looking for an internship or a first job in software or web development. [Write to me](mailto:mortajanijul47@gmail.com).
+> I'm a fresh graduate, ready to start full time in software or web development. [Write to me](mailto:mortajanijul47@gmail.com).
 
 ## What I have made
 
