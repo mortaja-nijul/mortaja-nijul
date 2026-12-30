@@ -75,3 +75,5 @@ Next I want to learn machine learning properly: how to train language models, an
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mortaja-nijul&style=for-the-badge&color=1b2452&labelColor=e2483d&label=Visitors" alt="Visitors">
 </p>
+
+<p align="center"><sub>The code is under the <a href="LICENSE">MIT License</a>. The artwork and the text about me are not. The letters in <code>stitch/letters.json</code> come from the Anek font, under the <a href="stitch/letters-LICENSE.txt">SIL Open Font License</a>.</sub></p>
