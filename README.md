@@ -37,12 +37,13 @@ I have just completed my B.Sc. in Computer Science and Engineering at Daffodil I
   <a href="https://github.com/mortaja-nijul/rmg-management-system"><img src="assets/garments.svg" width="410" alt="RMG Management System: garment stock and orders in Java"></a>
 </p>
 
-| Project | See it | Read it |
-|---|---|---|
-| Bank of North Bengal | [Try the bank](https://bank-of-north-bengal.vercel.app) | [Code](https://github.com/mortaja-nijul/bank-management-system) and [how it works](https://github.com/mortaja-nijul/bank-management-system/blob/main/docs/HOW_IT_WORKS.md) |
-| Exoplanet Builder | [Build a planet](https://exoplanet-builder-zeta.vercel.app) | [Code](https://github.com/mortaja-nijul/Exoplanet-Builder) |
-| The Jungle Book in 2D | [Pictures](https://github.com/mortaja-nijul/jungle-book-2d-opengl#readme) | [Code](https://github.com/mortaja-nijul/jungle-book-2d-opengl/blob/main/main.cpp) |
-| RMG Management System | [Pictures](https://github.com/mortaja-nijul/rmg-management-system#readme) | [Code](https://github.com/mortaja-nijul/rmg-management-system/blob/main/src/main/java/me/nijul/rmg/Rmg.java) |
+| Project | Status | Open it | Code |
+|---|---|---|---|
+| Bank of North Bengal | 🟢 **Live** | [Try the bank](https://bank-of-north-bengal.vercel.app) | [Code](https://github.com/mortaja-nijul/bank-management-system) and [how it works](https://github.com/mortaja-nijul/bank-management-system/blob/main/docs/HOW_IT_WORKS.md) |
+| Exoplanet Builder | 🟢 **Live** | [Build a planet](https://exoplanet-builder-zeta.vercel.app) | [Code](https://github.com/mortaja-nijul/Exoplanet-Builder) |
+| My portfolio | 🟢 **Live** | [Visit the site](https://nijul.vercel.app) | [Code](https://github.com/mortaja-nijul/Nijul_Portfolio) |
+| The Jungle Book in 2D | Runs on a computer | [Pictures](https://github.com/mortaja-nijul/jungle-book-2d-opengl#readme) | [Code](https://github.com/mortaja-nijul/jungle-book-2d-opengl/blob/main/main.cpp) |
+| RMG Management System | Runs on a computer | [Pictures](https://github.com/mortaja-nijul/rmg-management-system#readme) | [Code](https://github.com/mortaja-nijul/rmg-management-system/blob/main/src/main/java/me/nijul/rmg/Rmg.java) |
 
 ## What I am finding out
 
