@@ -26,7 +26,7 @@ I have just completed my B.Sc. in Computer Science and Engineering at Daffodil I
     <img src="assets/bank.svg" width="100%" alt="Bank of North Bengal: a complete bank with nine roles, made with React, Node.js and PostgreSQL">
   </picture>
 </a>
-<a href="https://exoplanet-builder-603695200346.asia-southeast1.run.app">
+<a href="https://exoplanet-builder-zeta.vercel.app">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/exoplanet-small.svg">
     <img src="assets/exoplanet.svg" width="100%" alt="Exoplanet Builder: design a planet in 3D and see whether life could survive there">
@@ -40,7 +40,7 @@ I have just completed my B.Sc. in Computer Science and Engineering at Daffodil I
 | Project | See it | Read it |
 |---|---|---|
 | Bank of North Bengal | [Try the bank](https://bank-of-north-bengal.vercel.app) | [Code](https://github.com/mortaja-nijul/bank-management-system) and [how it works](https://github.com/mortaja-nijul/bank-management-system/blob/main/docs/HOW_IT_WORKS.md) |
-| Exoplanet Builder | [Build a planet](https://exoplanet-builder-603695200346.asia-southeast1.run.app) | [Code](https://github.com/mortaja-nijul/Exoplanet-Builder) |
+| Exoplanet Builder | [Build a planet](https://exoplanet-builder-zeta.vercel.app) | [Code](https://github.com/mortaja-nijul/Exoplanet-Builder) |
 | The Jungle Book in 2D | [Pictures](https://github.com/mortaja-nijul/jungle-book-2d-opengl#readme) | [Code](https://github.com/mortaja-nijul/jungle-book-2d-opengl/blob/main/main.cpp) |
 | RMG Management System | [Pictures](https://github.com/mortaja-nijul/rmg-management-system#readme) | [Code](https://github.com/mortaja-nijul/rmg-management-system/blob/main/src/main/java/me/nijul/rmg/Rmg.java) |
 
