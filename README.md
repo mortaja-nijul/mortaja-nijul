@@ -11,7 +11,7 @@
   <a href="mailto:mortajanijul47@gmail.com"><img src="assets/label-email.svg" height="50" alt="Email me"></a>
 </p>
 
-This page is a *nakshi kantha*, the stitched cloth of Bengal that tells a story. Every picture in mine is something I made: the paddy field is a bank, the planet is a museum exhibit, the bear walks through a jungle I drew in code, and the shirts are a garments business.
+This page is a *nakshi kantha*, the stitched cloth of Bengal that tells a story. Every picture in mine is something I made: the paddy field is a bank, the planet is a museum exhibit, the bear walks through a jungle I drew in code, the shirts are a garments business, and the shield catches scam messages.
 
 I have just completed my B.Sc. in Computer Science and Engineering at Daffodil International University, where I was an executive member of the Computer and Programming Club.
 
@@ -32,6 +32,12 @@ I have just completed my B.Sc. in Computer Science and Engineering at Daffodil I
     <img src="assets/exoplanet.svg" width="100%" alt="Exoplanet Builder: design a planet in 3D and see whether life could survive there">
   </picture>
 </a>
+<a href="https://scam-sms-shield.vercel.app">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/scam-shield-small.svg">
+    <img src="assets/scam-shield.svg" width="100%" alt="Scam SMS Shield: paste an SMS in Bangla, Banglish or English and see if it is a scam, and why">
+  </picture>
+</a>
 <p align="center">
   <a href="https://github.com/mortaja-nijul/jungle-book-2d-opengl"><img src="assets/jungle.svg" width="410" alt="The Jungle Book in 2D: a moving jungle in C++ and OpenGL"></a>
   <a href="https://github.com/mortaja-nijul/rmg-management-system"><img src="assets/garments.svg" width="410" alt="RMG Management System: garment stock and orders in Java"></a>
@@ -41,6 +47,7 @@ I have just completed my B.Sc. in Computer Science and Engineering at Daffodil I
 |---|---|---|---|
 | Bank of North Bengal | 🟢 **Live** | [Try the bank](https://bank-of-north-bengal.vercel.app) | [Code](https://github.com/mortaja-nijul/bank-management-system) and [how it works](https://github.com/mortaja-nijul/bank-management-system/blob/main/docs/HOW_IT_WORKS.md) |
 | Exoplanet Builder | 🟢 **Live** | [Build a planet](https://exoplanet-builder-zeta.vercel.app) | [Code](https://github.com/mortaja-nijul/Exoplanet-Builder) |
+| Scam SMS Shield | 🟢 **Live** | [Check a message](https://scam-sms-shield.vercel.app/scan) | [Code](https://github.com/mortaja-nijul/scam-sms-shield) |
 | My portfolio | 🟢 **Live** | [Visit the site](https://nijul.vercel.app) | [Code](https://github.com/mortaja-nijul/Nijul_Portfolio) |
 | The Jungle Book in 2D | Runs on a computer | [Pictures](https://github.com/mortaja-nijul/jungle-book-2d-opengl#readme) | [Code](https://github.com/mortaja-nijul/jungle-book-2d-opengl/blob/main/main.cpp) |
 | RMG Management System | Runs on a computer | [Pictures](https://github.com/mortaja-nijul/rmg-management-system#readme) | [Code](https://github.com/mortaja-nijul/rmg-management-system/blob/main/src/main/java/me/nijul/rmg/Rmg.java) |
