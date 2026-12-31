@@ -67,7 +67,7 @@ A computer that learned Bangla from one place, such as film reviews, often gets 
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/tools-small.svg">
-  <img src="assets/tools.svg" width="100%" alt="Pages: TypeScript, JavaScript, React, Tailwind, HTML, CSS and Vite. Servers and data: Node.js, Express, PostgreSQL, Java and Maven. 3D and graphics: Three.js, C++ and OpenGL. Every day: Git, GitHub, Vercel, Cloudflare and Google Cloud.">
+  <img src="assets/tools.svg" width="100%" alt="Pages: TypeScript, JavaScript, React, Tailwind, HTML, CSS and Vite. Servers and data: Node.js, Express, PostgreSQL, Java, Maven, Python and FastAPI. 3D and graphics: Three.js, C++ and OpenGL. Every day: Git, GitHub, Vercel, Cloudflare and Google Cloud.">
 </picture>
 
 Next I want to learn machine learning properly: how to train language models, and how to build useful things with them.
