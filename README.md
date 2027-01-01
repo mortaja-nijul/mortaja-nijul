@@ -39,6 +39,10 @@ I have just completed my B.Sc. in Computer Science and Engineering at Daffodil I
   </picture>
 </a>
 <p align="center">
+  <a href="https://jonaki-code.vercel.app"><img src="assets/jonaki.svg" width="410" alt="Jonaki: bug tracking and test management for a software team, where every open bug is a firefly"></a>
+  <a href="https://mortaja-nijul.github.io/nikhut-robot-tester/"><img src="assets/nikhut.svg" width="410" alt="Nikhut: a robot that tests my websites in three browsers every night"></a>
+</p>
+<p align="center">
   <a href="https://github.com/mortaja-nijul/jungle-book-2d-opengl"><img src="assets/jungle.svg" width="410" alt="The Jungle Book in 2D: a moving jungle in C++ and OpenGL"></a>
   <a href="https://github.com/mortaja-nijul/rmg-management-system"><img src="assets/garments.svg" width="410" alt="RMG Management System: garment stock and orders in Java"></a>
 </p>
@@ -47,6 +51,8 @@ I have just completed my B.Sc. in Computer Science and Engineering at Daffodil I
 |---|---|---|---|
 | Bank of North Bengal | 🟢 **Live** | [Try the bank](https://bank-of-north-bengal.vercel.app) | [Code](https://github.com/mortaja-nijul/bank-management-system) and [how it works](https://github.com/mortaja-nijul/bank-management-system/blob/main/docs/HOW_IT_WORKS.md) |
 | Exoplanet Builder | 🟢 **Live** | [Build a planet](https://exoplanet-builder-zeta.vercel.app) | [Code](https://github.com/mortaja-nijul/Exoplanet-Builder) |
+| Jonaki | 🟢 **Live** | [Find the bugs](https://jonaki-code.vercel.app) | [Code](https://github.com/mortaja-nijul/jonaki-bug-tracker) |
+| Nikhut | 🟢 **Live** | [See last night's results](https://mortaja-nijul.github.io/nikhut-robot-tester/) | [Code](https://github.com/mortaja-nijul/nikhut-robot-tester) |
 | Scam SMS Shield | 🟢 **Live** | [Check a message](https://scam-sms-shield.vercel.app/scan) | [Code](https://github.com/mortaja-nijul/scam-sms-shield) |
 | My portfolio | 🟢 **Live** | [Visit the site](https://nijul.vercel.app) | [Code](https://github.com/mortaja-nijul/Nijul_Portfolio) |
 | The Jungle Book in 2D | Runs on a computer | [Pictures](https://github.com/mortaja-nijul/jungle-book-2d-opengl#readme) | [Code](https://github.com/mortaja-nijul/jungle-book-2d-opengl/blob/main/main.cpp) |
